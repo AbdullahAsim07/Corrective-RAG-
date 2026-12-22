@@ -1,0 +1,22 @@
+# Virtual Environment (Matches your folder name)
+myenv/
+venv/
+.venv/
+
+# Environment variables & API Keys
+.env
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local Vector Databases (if created by your RAG notebooks)
+chroma/
+faiss_index/
+*.sqlite3
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
